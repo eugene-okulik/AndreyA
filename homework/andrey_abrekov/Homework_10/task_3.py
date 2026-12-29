@@ -28,7 +28,7 @@ def calc(first, second, operation):
     elif operation == '*':
         return first * second
 
-result = calc(first, second)
 
+result = calc(first, second)
 
 print(result)
