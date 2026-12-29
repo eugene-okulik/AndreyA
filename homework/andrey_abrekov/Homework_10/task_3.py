@@ -27,6 +27,6 @@ def calc(first, second, operation):
         return first / second
     elif operation == '*':
         return first * second
-
 result = calc(first, second)
+
 print(result)
